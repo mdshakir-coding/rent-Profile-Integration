@@ -5,7 +5,7 @@ import logger from "./utils/logger.js";
 import "./crons/cronSchedular.js";
 
 
-import {syncTenancy} from "./controller/tencyComtroller.js";
+import {syncTenancy} from "./controller/tenancyController.js";
 
 logger.info("Loaded API Token:", process.env.HUBSPOT_API_KEY);
 const PORT = process.env.PORT || 3500;
