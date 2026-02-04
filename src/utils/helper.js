@@ -56,7 +56,7 @@ function cleanProps(obj) {
 
 // Tenancy Creation Payload 
 function createTenancyPayload() {
-  return {
+  const payload = {
     branch_id: "71",
     address_line1: "32 London Bridge Street",
     city: "London",
@@ -115,5 +115,10 @@ function createTenancyPayload() {
 
     api_key: "sandboxLWsEW1Ch5APhr6ICy4d7BKhi"
   };
+
+  return payload;
 }
+
+
+
 export { cleanProps, createTenancyPayload };
